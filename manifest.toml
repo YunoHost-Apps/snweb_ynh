@@ -7,7 +7,7 @@ name = "Standard Notes"
 description.en = "End-to-end encrypted note-taking app"
 description.fr = "Application de prise de notes chiffrées"
 
-version = "3.203.3~ynh1"
+version = "3.203.6~ynh1"
 
 maintainers = ["Fabian Wilkens"]
 
@@ -55,8 +55,8 @@ ram.runtime = "1500M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/standardnotes/app/archive/refs/tags/@standardnotes/web@3.203.3.tar.gz"
-    sha256 = "e621628c4eda53a05ac5ddef672da2abd55ee7330400ee7f85989b78751f46a8"
+    url = "https://github.com/standardnotes/app/archive/refs/tags/@standardnotes/web@3.203.6.tar.gz"
+    sha256 = "b85a88abfa0daca75f53ca2d716ec5bdb5768762374683241ee219bd7aaab033"
 
     autoupdate.strategy = "latest_github_tag"
     autoupdate.version_regex = "^@standardnotes/web@(.*)$"
